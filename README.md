@@ -1,2 +1,15 @@
-# JogoDaVelha
-Jogo da velha em Java, para estudo do funcionamento de matrizes e métodos, layout feito no prompt de comando.
+# 🎮 Jogo da Velha - Java
+
+Projeto desenvolvido em Java como prática de lógica de programação e estrutura de controle.
+
+## 📌 Sobre o projeto
+
+Este é um jogo da velha executado no terminal, onde o jogador e CPU se alternam marcando posições no tabuleiro até que haja um vencedor ou empate.
+
+O objetivo do projeto é treinar:
+
+- Estruturas condicionais
+- Laços de repetição
+- Matrizes
+- Organização de código
+- Entrada de dados com Scanner
